@@ -18,7 +18,7 @@ public abstract class ExposedEntityTypeTagProvider extends EntityTypeTagsProvide
 	}
 
 	@Override
-	public TagAppender<EntityType<?>, EntityType<?>> tag(TagKey<EntityType<?>> tag) {
+	public TagAppender<EntityType<?>> tag(TagKey<EntityType<?>> tag) {
 		return super.tag(tag);
 	}
 }
