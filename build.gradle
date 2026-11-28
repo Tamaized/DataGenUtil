@@ -124,7 +124,7 @@ repositories {
 }
 
 dependencies {
-//    runtimeOnly "mezz.jei:jei-${project.minecraft_version}-neoforge:${project.jei_version}"
+    runtimeOnly "mezz.jei:jei-${project.jei_version}"
 
 	def beanification = "tamaized:beanification-fml-connector:${project.beanification_fml_version}"
 	implementation beanification
